@@ -1,0 +1,26 @@
+// Testbench 
+`timescale 1ns/1ps
+module tb_demux;
+  reg a;
+  reg [2:0] s;
+  wire [7:0]y;
+  integer i,j;
+  
+  demux_1x8 dut(
+    .a(a),
+    .s(s),
+    .y(y));
+  initial begin 
+    $dumpfile("demux.vcd");
+    $dumpvars(0,tb_demux);
+    $monitor("Time=%0t | A=%b | S=%b | Y=%b",$time,a,s,y);
+    for(i=0;i<8;i=i+1) begin
+      for(j=0;j<2;j=j+1) begin
+        a=j;
+        s=i;
+        #10;
+      end
+    end
+    $finish;
+  end
+endmodule
