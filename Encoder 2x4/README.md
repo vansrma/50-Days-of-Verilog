@@ -1,5 +1,5 @@
 
-# Day 14 – 4×2 Encoder (Verilog HDL)
+# Day 15 – 4×2 Encoder (Verilog HDL)
 
 ## Overview
 Designed and simulated a 4×2 Encoder using Verilog HDL as part of my 50 Days of Verilog HDL Challenge.
@@ -64,4 +64,4 @@ The encoder converts the active input position into its corresponding binary cod
 This is a basic encoder and assumes only one input is HIGH at a time. It does not handle multiple active inputs or provide a valid output signal.
 
 ---
-**50 Days of Verilog HDL Challenge – Day 14/50**
+**50 Days of Verilog HDL Challenge – Day 15/50**

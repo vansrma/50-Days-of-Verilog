@@ -1,5 +1,5 @@
 
-# Day 12 – 1×4 Demultiplexer (Verilog HDL)
+# Day 13 – 1×4 Demultiplexer (Verilog HDL)
 
 ## Overview
 Designed and simulated a 1×4 Demultiplexer using Verilog HDL as part of my 50 Days of Verilog HDL Challenge.
@@ -61,4 +61,4 @@ Only the selected output follows the input. All other outputs remain LOW.
 - Memory selection circuits
 
 ---
-**50 Days of Verilog HDL Challenge – Day 12/50**
+**50 Days of Verilog HDL Challenge – Day 13/50**
